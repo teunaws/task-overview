@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-03 21:30 UTC",
+  "checked_at": "2026-12-03 22:01 UTC",
   "tasks": [
     {
       "id": "01a23da6-fc27-7491-a392-647bd0bf2a12",
       "name": "[PRIORITY] Quick and easy! Check the accuracy of translations in AI generated images! (ID: NB-19-C3)",
       "pay": "$28.00/hr",
-      "tasks": "3",
+      "tasks": "2",
       "created": "Dec 3",
       "url": "https://app.dataannotation.tech/workers/projects/01a23da6-fc27-7491-a392-647bd0bf2a12",
       "badges": []
