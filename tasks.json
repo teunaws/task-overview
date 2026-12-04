@@ -1,6 +1,15 @@
 {
-  "checked_at": "2026-12-04 00:30 UTC",
+  "checked_at": "2026-12-04 01:01 UTC",
   "tasks": [
+    {
+      "id": "01a23db8-f60f-725b-8300-64e83c9a2738",
+      "name": "[PRIORITY] Reconcile previous accuracy ratings of translations in AI generated images! (ID: NB-19-C3)",
+      "pay": "$28.00/hr",
+      "tasks": "2",
+      "created": "Dec 3",
+      "url": "https://app.dataannotation.tech/workers/projects/01a23db8-f60f-725b-8300-64e83c9a2738",
+      "badges": []
+    },
     {
       "id": "52fff835-ba98-4000-8efc-2a7e7e26b577",
       "name": "[QUALIFICATION] Biology Knowledge Assessment",
