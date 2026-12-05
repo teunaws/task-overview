@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05 21:30 UTC",
+  "checked_at": "2026-12-05 22:01 UTC",
   "tasks": [
     {
       "id": "52fff835-ba98-4000-8efc-2a7e7e26b577",
@@ -51,20 +51,6 @@
       "created": "Nov 19",
       "url": "https://app.dataannotation.tech/workers/projects/42cc61fc-7180-4433-8572-7c680020ab69",
       "badges": []
-    },
-    {
-      "id": "01a241fc-d2cd-77ee-aec1-c1e8ecac571b",
-      "name": "Achilles - Coding Side by Side Comparisons (Correctness + Instruction Following) (ID: V-58271)",
-      "pay": "$75.00/hr",
-      "tasks": "1",
-      "created": "Dec 4",
-      "url": "https://app.dataannotation.tech/workers/projects/01a241fc-d2cd-77ee-aec1-c1e8ecac571b",
-      "badges": [
-        {
-          "kind": "domain_coding",
-          "label": "Coding"
-        }
-      ]
     },
     {
       "id": "4b5f7f43-9f9a-4f75-8ab1-b446297dd4fd",
